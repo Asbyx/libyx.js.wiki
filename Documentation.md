@@ -8,10 +8,10 @@ Create the canvas where the application will be executed.
 
 ## background
 ```javascript
-function background(r, b, g){}
+function background(r, g, b){}
 ```
 Set the color of the background of the canvas.
-- **args**: ``r``, ``b``, ``g``: respectively red, blue and green value (0-255).  
+- **args**: ``r``, ```g`, ``b``: respectively red, green and blue value (0-255).  
 Filling only the ``r`` value results in setting the background with a grey value
 
 ## clear
@@ -27,3 +27,124 @@ Clear the canvas, i.e. erase everything.
 function log(text){}
 ```
 Shorter syntax for ``console.log(text)``.
+
+# Drawing functions
+## fill
+```javascript
+function fill(r, g, b, a){}
+```
+Set the color of the next shape drawn using rgba.
+- **args**: ``r``, ```g`, ``b``, ``a``: respectively red, green, blue and alpha canal value (0-255).  
+
+## rectCenter
+```javascript
+function rectCenter(arg) {}
+```
+Change the center of the next rectangle drawn, i.e. the location of (x, y) relative to the rectangle.
+- **args**: "TR", "TL", "BR", "BL" or "C" (i.e. Top-Right, Top-Left, Bottom-Right, Bottom-Left, Center)
+
+## rect
+```javascript
+function rect(x, y, width, height) {}
+```
+Draw a rectangle in the canvas.
+- **args**: ``x`` and ``y`` coordinates of the rectangle  
+``width``, ``height`` of the rectangle, in px
+
+## circle
+```javascript
+function circle(x, y, radius) {}
+```
+Draw a circle in a canvas.
+- **args**: ``x`` and ``y`` coordinates of the circle, ``radius`` of the circle 
+
+
+## line
+```javascript
+function line(x, y, xf, yf) {}
+```
+Draw a line in the canvas.
+- **args**: (``x``, ``y``): coordinates of the start of the line  
+(``xf``, ``yf``): coordinates of the end of the line
+
+## textSize
+```javascript
+function textSize(n) {}
+```
+Change the font size of the next text which will be written.
+- **args**: ``n``: size, number
+
+## text
+```javascript
+function text(text, x, y, font) {}
+```
+Write text on the canvas.
+- **args**: ``text``, to be written at coordinates ``(x, y)``.  
+``font``: font style, by default is "Arial"
+
+# Images
+## newImage
+```javascript
+function newImage(src) {}
+```
+Load an image.  
+-**args**: ``src``: path to the images  
+-**returns**: the image loaded  
+
+## drawImage
+```javascript
+function drawImage(i, x, y, s1, s2, r, center) {}
+```  
+Draw the image in canvas.  
+-**args**: ``i`` the image to draw  
+``(x, y)`` coordinates  
+``s1``, ``s2``: scales for the width and the height, respectively (default: 1)  
+``center``: boolean, indicates whether the image should be drawn with (x, y) as its center (default: false)  
+
+### Example:
+```javascript
+let img = newImage("path/to/image.png");
+drawImage(img, 10, 20, 1.5, 1, 0, true);
+//-> the center of img will be drawn at coordinates (10, 20), with its width scaled by 1.5
+```
+
+# Keyboard functions
+## isKeyDown
+```javascript
+function isKeyDown(key) {}
+```  
+Check whether the given key is down (currently pressed).
+- **args**: ``key``: key to check (for arrows, the name of the keys are "Up", "Down", "Left" or "Right", for the spacebar it is "Space")  
+- **returns** boolean
+
+## isKeyPressed and isKeyReleased
+**Thoses functions must be implemented in your application in order to be used.**  
+The way they work is the following: when a key is pressed (or released), the library calls ``isKeyPressed(key)`` (or ``isKeyReleased(key)``)  
+If no function is implemented, the application ignores it, else it executes the defined function.  
+### Example
+```javascript
+function main(){
+	requestAnimationFrame(main); //do not delete this line, it allow the canvas to be updated every frame
+	background(0);
+}
+
+
+function isKeyPressed(key){
+	if(key === "Space"){
+		fill(255);
+		textSize(40);
+		text("Space bar pressed ! ", 10, 50);
+	}
+}
+
+function isKeyReleased(key){
+	if(key === "Space"){
+		fill(255);
+		textSize(10);
+		text("Space bar released !", 10, 80);
+	}
+}
+```  
+
+
+
