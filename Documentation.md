@@ -121,7 +121,7 @@ Check whether the given key is down (currently pressed).
 **Thoses functions must be implemented in your application in order to be used.**  
 The way they work is the following: when a key is pressed (or released), the library calls ``isKeyPressed(key)`` (or ``isKeyReleased(key)``)  
 If no function is implemented, the application ignores it, else it executes the defined function.  
-### Example
+### Example:
 ```javascript
 function main(){
 	requestAnimationFrame(main); //do not delete this line, it allow the canvas to be updated every frame
