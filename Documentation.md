@@ -11,7 +11,7 @@ Create the canvas where the application will be executed.
 function background(r, g, b){}
 ```
 Set the color of the background of the canvas.
-- **args**: ``r``, ```g`, ``b``: respectively red, green and blue value (0-255).  
+- **args**: ``r``, ``g``, ``b``: respectively red, green and blue value (0-255).  
 Filling only the ``r`` value results in setting the background with a grey value
 
 ## clear
@@ -34,7 +34,7 @@ Shorter syntax for ``console.log(text)``.
 function fill(r, g, b, a){}
 ```
 Set the color of the next shape drawn using rgba.
-- **args**: ``r``, ```g`, ``b``, ``a``: respectively red, green, blue and alpha canal value (0-255).  
+- **args**: ``r``, ``g``, ``b``, ``a``: respectively red, green, blue and alpha canal value (0-255).  
 
 ## rectCenter
 ```javascript
@@ -48,7 +48,7 @@ Change the center of the next rectangle drawn, i.e. the location of (x, y) relat
 function rect(x, y, width, height) {}
 ```
 Draw a rectangle in the canvas.
-- **args**: ``x`` and ``y`` coordinates of the rectangle  
+- **args**: ``(x, y)`` coordinates of the rectangle  
 ``width``, ``height`` of the rectangle, in px
 
 ## circle
@@ -56,7 +56,7 @@ Draw a rectangle in the canvas.
 function circle(x, y, radius) {}
 ```
 Draw a circle in a canvas.
-- **args**: ``x`` and ``y`` coordinates of the circle, ``radius`` of the circle 
+- **args**: ``(x, y)`` coordinates of the circle, ``radius`` of the circle 
 
 
 ## line
@@ -64,8 +64,8 @@ Draw a circle in a canvas.
 function line(x, y, xf, yf) {}
 ```
 Draw a line in the canvas.
-- **args**: (``x``, ``y``): coordinates of the start of the line  
-(``xf``, ``yf``): coordinates of the end of the line
+- **args**: ``(x, y)`` coordinates of the start of the line  
+``(xf, yf)`` coordinates of the end of the line
 
 ## textSize
 ```javascript
@@ -228,5 +228,17 @@ function isPointInRect(px, py, rx, ry, rw, rh) {}
 - **args**: ``(px, py)`` coordinates of the point  
 ``(rx, ry)`` coordinates of the top-left corner of the rectangle  
 ``rw`` and ``rh``, respectively the width and the height of the rectangle  
+
+
+# Other
+## random
+Return a random number between a (included) and b (excluded).
+```javascript
+function random(a, b, isInt) {}
+```  
+- **args**: ``a`` lower bound, included  
+``b`` upper bound, excluded  
+``isInt`` true if the ask number should be an integer, false otherwise (default: false)
+
 
 
