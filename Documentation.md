@@ -108,6 +108,11 @@ drawImage(img, 10, 20, 1.5, 1, 0, true);
 //-> the center of img will be drawn at coordinates (10, 20), with its width scaled by 1.5
 ```
 
+
+
+
+
+
 # Keyboard functions
 ## isKeyDown
 ```javascript
@@ -145,6 +150,17 @@ function isKeyReleased(key){
 	}
 }
 ```  
+
+# Vector
+Class describing a 2D Vector.
+```javascript
+let v = new Vector(x, y);
+```  
+## magnitude  
+Returns the magnitude of the vector.  
+```javascript
+v.magnitude();
+``` 
 
 
 
