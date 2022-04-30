@@ -198,4 +198,22 @@ function dist(x1, y1, x2, y2) {}
 - **args**: ``(x1, y2)`` coordinates of the first point  
 ``(x2, y2)`` coordinates of the second point
 
+## areCircleColliding
+Return true if the circles are colliding.
+```javascript
+function areCircleColliding(c1x, c1y, c1r, c2x, c2y, c2r) {}
+```  
+- **args**: ``(c1x, c1y)`` coordinates of the first circle, ``c1r`` the radius of the first circle  
+``(c2x, c2y)`` coordinates of the second circle, ``c2r`` the radius of the second circle    
+- **returns** ``true`` is the circles are colliding.  
+
+
+
+
+
+
+
+
+
+
 
