@@ -205,15 +205,28 @@ function areCircleColliding(c1x, c1y, c1r, c2x, c2y, c2r) {}
 ```  
 - **args**: ``(c1x, c1y)`` coordinates of the first circle, ``c1r`` the radius of the first circle  
 ``(c2x, c2y)`` coordinates of the second circle, ``c2r`` the radius of the second circle    
-- **returns** ``true`` is the circles are colliding.  
+- **returns** ``true`` if the circles are colliding.  
 
 
+## areRectsColliding
+Return true if the rectangle are colliding.  
+```javascript
+function areRectsColliding(ul1x, ul1y, br1x, br1y, ul2x, ul2y, br2x, br2y) {}
+```  
+- **args**: ``(ul1x, ul1y)`` coordinates of the top-left corner of the first rectangle  
+``(br1x, br1y)`` coordinates of the bottom-right corner of the first rectangle  
+``(ul2x, ul2y)`` coordinates of the top-left corner of the second rectangle  
+``(br2x, br2y)`` coordinates of the bottom-right corner of the second rectangle  
+- **returns** ``true`` if the rectangles are colliding. 
 
 
-
-
-
-
-
+## isPointInRect
+Return true if the point is in the rectangle.
+```javascript
+function isPointInRect(px, py, rx, ry, rw, rh) {}
+```  
+- **args**: ``(px, py)`` coordinates of the point  
+``(rx, ry)`` coordinates of the top-left corner of the rectangle  
+``rw`` and ``rh``, respectively the width and the height of the rectangle  
 
 
