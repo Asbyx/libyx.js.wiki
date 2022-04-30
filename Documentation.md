@@ -6,6 +6,14 @@ function newCanvas(width, height){}
 Create the canvas where the application will be executed.  
 - **args**: ``width`` and ``height`` of the canvas, in px.
 
+## run
+Starting point of an application. When called, the function ``app`` will be called at the desired framerate.
+```javascript
+function run(app, framerate){}
+```  
+- **args**: ``app`` root function of your application. *Must have no arguments or default arguments*  
+``framerate`` desired: ``app`` will be called every 1000/``framerate``ms
+
 ## background
 ```javascript
 function background(r, g, b){}
