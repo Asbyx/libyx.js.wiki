@@ -88,15 +88,15 @@ Write text on the canvas.
 function newImage(src) {}
 ```
 Load an image.  
--**args**: ``src``: path to the images  
--**returns**: the image loaded  
+- **args**: ``src``: path to the images  
+- **returns**: the image loaded  
 
 ## drawImage
 ```javascript
 function drawImage(i, x, y, s1, s2, r, center) {}
 ```  
 Draw the image in canvas.  
--**args**: ``i`` the image to draw  
+- **args**: ``i`` the image to draw  
 ``(x, y)`` coordinates  
 ``s1``, ``s2``: scales for the width and the height, respectively (default: 1)  
 ``center``: boolean, indicates whether the image should be drawn with (x, y) as its center (default: false)  
