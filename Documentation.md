@@ -159,8 +159,43 @@ let v = new Vector(x, y);
 ## magnitude  
 Returns the magnitude of the vector.  
 ```javascript
-v.magnitude();
+let magnitude = v.magnitude();
 ``` 
 
+## setMagnitude
+Set the magnitude of the vector while keeping its angle.  
+```javascript
+v.setMagnitude(n);
+```  
+- **args**: ``n`` new magnitude  
+
+
+## angle  
+Returns the angle of the vector.  
+```javascript
+let angle = v.angle();
+```  
+
+
+## setAngle
+Set the angle of the vector.  
+```javascript
+v.setAngle(a);
+```  
+- **args**: ``a`` new angle, in radian
+
+
+
+
+
+
+# Hitboxs calculation
+## dist
+Return the distances between two points.
+```javascript
+function dist(x1, y1, x2, y2) {}
+```  
+- **args**: ``(x1, y2)`` coordinates of the first point  
+``(x2, y2)`` coordinates of the second point
 
 
